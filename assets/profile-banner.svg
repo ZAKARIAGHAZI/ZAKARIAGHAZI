@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Zakaria Ghazi | Data Science and AI</title>
+  <desc id="desc">A navy and turquoise portfolio banner with a stylized connected data graph.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="0.9">
+      <stop offset="0" stop-color="#0B1224"/>
+      <stop offset="1" stop-color="#18364A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#8B9CFB"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#A5F3FC" opacity=".07"/>
+    </pattern>
+    <clipPath id="round"><rect width="1200" height="320" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <circle cx="1020" cy="145" r="255" fill="#3A83A8" opacity=".08"/>
+    <circle cx="1020" cy="145" r="185" fill="none" stroke="#67E8F9" stroke-width="1.2" opacity=".16"/>
+    <circle cx="1020" cy="145" r="132" fill="none" stroke="#67E8F9" stroke-width="1.2" opacity=".24" stroke-dasharray="6 7"/>
+    <rect x="65" y="45" width="48" height="4" rx="2" fill="#67E8F9"/>
+    <text x="65" y="79" font-family="Arial, sans-serif" font-size="18" font-weight="bold" letter-spacing="2.2" fill="#A5F3FC">DATA SCIENCE &amp; AI</text>
+    <text x="62" y="151" font-family="Arial, sans-serif" font-size="59" font-weight="bold" fill="#F8FAFC">Zakaria Ghazi</text>
+    <text x="65" y="200" font-family="Arial, sans-serif" font-size="24" fill="#D7E5F5">AI Engineering  ·  Machine Learning  ·  MLOps</text>
+    <text x="65" y="236" font-family="Arial, sans-serif" font-size="20" fill="#A6BED0">Final-year Master's student at ENSA El Jadida</text>
+    <rect x="65" y="266" width="243" height="34" rx="17" fill="#164E63" stroke="#67E8F9" stroke-opacity=".5"/>
+    <circle cx="86" cy="283" r="5" fill="#5EEAD4"/>
+    <text x="101" y="289" font-family="Arial, sans-serif" font-weight="bold" font-size="15" fill="#D7F9F6">OPEN TO PFE 2027</text>
+    <g fill="none" stroke="url(#accent)" stroke-width="2.3" opacity=".78">
+      <path d="M824 103 942 55 1050 101 1116 211 990 253 882 212 824 103 1018 157 942 55M1018 157 1050 101M1018 157 1116 211M1018 157 990 253M1018 157 882 212M942 55 882 212M1050 101 990 253"/>
+    </g>
+    <g fill="#11283B" stroke="#A5F3FC" stroke-width="2.5">
+      <circle cx="824" cy="103" r="9"/><circle cx="942" cy="55" r="12"/><circle cx="1050" cy="101" r="10"/><circle cx="1116" cy="211" r="8"/><circle cx="990" cy="253" r="11"/><circle cx="882" cy="212" r="8"/>
+    </g>
+    <circle cx="1018" cy="157" r="25" fill="#67E8F9" opacity=".12"/>
+    <circle cx="1018" cy="157" r="14" fill="#67E8F9"/>
+    <circle cx="1018" cy="157" r="5" fill="#0B1224"/>
+  </g>
+</svg>
