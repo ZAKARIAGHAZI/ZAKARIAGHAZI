@@ -1,11 +1,19 @@
+<h1 align="center">Hi, I'm Zakaria Ghazi 👋</h1>
+
+<h3 align="center">Data Science &amp; AI Master's Student</h3>
+
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Zakaria Ghazi, Data Science and AI Master's student, AI Engineering, Machine Learning and MLOps" width="100%"/>
+  AI Engineering · Machine Learning · MLOps<br/>
+  ENSA El Jadida, Morocco
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/zakaria-ghazi-597286256/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/ZAKARIAGHAZI?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-334155?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="My repositories"/></a>
+  <a href="https://www.linkedin.com/in/zakaria-ghazi-597286256/"><img src="assets/linkedin-icon.svg" alt="LinkedIn" width="36" height="36"/></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/ZAKARIAGHAZI?tab=repositories"><img src="assets/github-icon.svg" alt="GitHub" width="36" height="36"/></a>
 </p>
+
+<!-- Social icon artwork sourced from Devicon: https://github.com/devicons/devicon -->
 
 ## 👋 About me
 
